@@ -1,0 +1,34 @@
+{
+  "nom_page": "LA COTE TCG",
+  "heure_publication": 18,
+  "planning": {
+    "lundi": "hausses",
+    "mardi": "devine",
+    "mercredi": "baisses",
+    "jeudi": "duel",
+    "vendredi": "extension",
+    "samedi": "devine",
+    "dimanche": "budget"
+  },
+  "jour_joker": "samedi",
+  "cartes": {
+    "nombre_extensions": 14,
+    "prix_mini": 8,
+    "variation_mini": 5,
+    "variation_maxi": 150,
+    "prix_budget_mini": 2,
+    "prix_budget_maxi": 10,
+    "jours_sans_repeter_une_carte": 21,
+    "age_maxi_des_prix_en_jours": 4
+  },
+  "boutique": {
+    "nom": "SinyaTCG",
+    "url": "https://sinyatcg.fr",
+    "produits_affiches": 8,
+    "jours_de_pub": ["vendredi", "dimanche"]
+  },
+  "affiliation_ebay": {
+    "campagne": ""
+  },
+  "hashtags": ["#pokemontcg", "#cartespokemon", "#collectionpokemon"]
+}
