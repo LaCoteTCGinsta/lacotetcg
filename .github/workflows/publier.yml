@@ -15,17 +15,18 @@ concurrency: robot
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 25
     env:
       INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
       PUBLIER: ${{ vars.PUBLIER }}
       FORCER: ${{ github.event_name == 'workflow_dispatch' && 'oui' || 'non' }}
       FORMAT: ${{ inputs.format }}
+      NAVIGATEUR: chrome
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
-      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - run: pip install -r requirements.txt
       - name: Relever les prix et dessiner les slides
         run: |
           if [ "$FORMAT" = "apercu" ]; then python robot/lancer.py apercu; else python robot/lancer.py preparer "$FORMAT"; fi
