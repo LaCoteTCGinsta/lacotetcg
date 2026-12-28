@@ -1,5 +1,6 @@
 """Dessine les slides (1080 x 1350, JPEG) avec les vraies cartes."""
 import html
+import os
 import shutil
 import tempfile
 from pathlib import Path
@@ -183,7 +184,7 @@ def dessiner(post, dossier=None):
             (atelier / images[carte["id"]]).write_bytes(brut)
         fichiers = []
         with sync_playwright() as p:
-            navigateur = p.chromium.launch()
+            navigateur = p.chromium.launch(channel=os.environ.get("NAVIGATEUR") or None)
             page = navigateur.new_page(viewport={"width": 1080, "height": 1350})
             for n, contenu in enumerate(composer(post, images), 1):
                 (atelier / "slide.html").write_text(contenu, encoding="utf-8")
