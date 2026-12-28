@@ -1,0 +1,1423 @@
+{
+ "base1": {
+  "nom": "Set de Base",
+  "date": "1999-01-09",
+  "serie": "base",
+  "officiel": 102,
+  "total": 102
+ },
+ "base2": {
+  "nom": "Jungle",
+  "date": "1999-06-16",
+  "serie": "base",
+  "officiel": 64,
+  "total": 64
+ },
+ "basep": {
+  "nom": "Wizards Black Star Promos",
+  "date": "1999-07-01",
+  "serie": "base",
+  "officiel": 53,
+  "total": 53
+ },
+ "wp": {
+  "nom": "W Promotional",
+  "date": "1999-09-01",
+  "serie": "base",
+  "officiel": 7,
+  "total": 7
+ },
+ "base3": {
+  "nom": "Fossile",
+  "date": "1999-10-10",
+  "serie": "base",
+  "officiel": 62,
+  "total": 62
+ },
+ "jumbo": {
+  "nom": "Cartes Jumbo",
+  "date": "2000-02-01",
+  "serie": "misc",
+  "officiel": 160,
+  "total": 160
+ },
+ "base5": {
+  "nom": "Team Rocket",
+  "date": "2000-04-24",
+  "serie": "base",
+  "officiel": 82,
+  "total": 83
+ },
+ "neo1": {
+  "nom": "Neo Genesis",
+  "date": "2000-12-16",
+  "serie": "neo",
+  "officiel": 111,
+  "total": 111
+ },
+ "neo2": {
+  "nom": "Neo Discovery",
+  "date": "2001-06-01",
+  "serie": "neo",
+  "officiel": 75,
+  "total": 75
+ },
+ "neo3": {
+  "nom": "Neo Revelation",
+  "date": "2001-09-21",
+  "serie": "neo",
+  "officiel": 64,
+  "total": 66
+ },
+ "neo4": {
+  "nom": "Neo Destiny",
+  "date": "2002-02-28",
+  "serie": "neo",
+  "officiel": 105,
+  "total": 113
+ },
+ "ecard1": {
+  "nom": "Expedition",
+  "date": "2002-09-15",
+  "serie": "ecard",
+  "officiel": 165,
+  "total": 165
+ },
+ "ecard2": {
+  "nom": "Aquapolis",
+  "date": "2003-01-15",
+  "serie": "ecard",
+  "officiel": 147,
+  "total": 186
+ },
+ "ex1": {
+  "nom": "EX Rubis & Saphir",
+  "date": "2003-07-01",
+  "serie": "ex",
+  "officiel": 109,
+  "total": 109
+ },
+ "ex2": {
+  "nom": "EX Tempête de sable",
+  "date": "2003-09-18",
+  "serie": "ex",
+  "officiel": 100,
+  "total": 100
+ },
+ "np": {
+  "nom": "Promo Nintendo",
+  "date": "2003-10-01",
+  "serie": "pop",
+  "officiel": 40,
+  "total": 40
+ },
+ "ex3": {
+  "nom": "EX Dragon",
+  "date": "2003-11-24",
+  "serie": "ex",
+  "officiel": 97,
+  "total": 100
+ },
+ "ex4": {
+  "nom": "EX Team Magma vs Team Aqua",
+  "date": "2004-03-01",
+  "serie": "ex",
+  "officiel": 95,
+  "total": 97
+ },
+ "ex5": {
+  "nom": "EX Légendes Oubliées",
+  "date": "2004-06-01",
+  "serie": "ex",
+  "officiel": 101,
+  "total": 102
+ },
+ "tk-ex-latio": {
+  "nom": "EX Kit dresseur (Latios)",
+  "date": "2004-07-01",
+  "serie": "tk",
+  "officiel": 10,
+  "total": 10
+ },
+ "tk-ex-latia": {
+  "nom": "EX Kit dresseur (Latias)",
+  "date": "2004-07-01",
+  "serie": "tk",
+  "officiel": 10,
+  "total": 10
+ },
+ "ex6": {
+  "nom": "EX Rouge Feu & Vert Feuille",
+  "date": "2004-09-01",
+  "serie": "ex",
+  "officiel": 112,
+  "total": 116
+ },
+ "pop1": {
+  "nom": "POP Série 1",
+  "date": "2004-09-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "ex8": {
+  "nom": "EX Deoxys",
+  "date": "2005-02-01",
+  "serie": "ex",
+  "officiel": 107,
+  "total": 108
+ },
+ "ex9": {
+  "nom": "EX Émeraude",
+  "date": "2005-05-09",
+  "serie": "ex",
+  "officiel": 106,
+  "total": 107
+ },
+ "pop2": {
+  "nom": "POP Série 2",
+  "date": "2005-08-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "exu": {
+  "nom": "EX Forces Cachées Collection Zarbi",
+  "date": "2005-08-22",
+  "serie": "ex",
+  "officiel": 28,
+  "total": 28
+ },
+ "ex10": {
+  "nom": "EX Forces Cachées",
+  "date": "2005-08-22",
+  "serie": "ex",
+  "officiel": 115,
+  "total": 117
+ },
+ "ex11": {
+  "nom": "EX Espèces Delta",
+  "date": "2005-10-31",
+  "serie": "ex",
+  "officiel": 113,
+  "total": 114
+ },
+ "ex12": {
+  "nom": "EX Créateurs de légendes",
+  "date": "2006-02-13",
+  "serie": "ex",
+  "officiel": 92,
+  "total": 93
+ },
+ "tk-ex-p": {
+  "nom": "EX Kit dresseur (Positi)",
+  "date": "2006-03-01",
+  "serie": "tk",
+  "officiel": 12,
+  "total": 12
+ },
+ "tk-ex-m": {
+  "nom": "EX Kit dresseur (Négapi)",
+  "date": "2006-03-01",
+  "serie": "tk",
+  "officiel": 12,
+  "total": 12
+ },
+ "pop3": {
+  "nom": "POP Série 3",
+  "date": "2006-04-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "ex13": {
+  "nom": "EX Fantômes Holon",
+  "date": "2006-05-03",
+  "serie": "ex",
+  "officiel": 110,
+  "total": 111
+ },
+ "pop4": {
+  "nom": "POP Série 4",
+  "date": "2006-08-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "ex14": {
+  "nom": "EX Gardiens de Cristal",
+  "date": "2006-08-30",
+  "serie": "ex",
+  "officiel": 100,
+  "total": 100
+ },
+ "ex15": {
+  "nom": "EX Île des Dragons",
+  "date": "2006-11-08",
+  "serie": "ex",
+  "officiel": 101,
+  "total": 101
+ },
+ "ex16": {
+  "nom": "EX Gardiens du Pouvoir",
+  "date": "2007-02-17",
+  "serie": "ex",
+  "officiel": 108,
+  "total": 108
+ },
+ "dpp": {
+  "nom": "Promo DP",
+  "date": "2007-05-01",
+  "serie": "dp",
+  "officiel": 56,
+  "total": 56
+ },
+ "dp1": {
+  "nom": "Diamant & Perle",
+  "date": "2007-05-01",
+  "serie": "dp",
+  "officiel": 130,
+  "total": 130
+ },
+ "dp2": {
+  "nom": "Trésors Mystérieux",
+  "date": "2007-08-01",
+  "serie": "dp",
+  "officiel": 123,
+  "total": 124
+ },
+ "tk-dp-m": {
+  "nom": "DP Kit dresseur (Manaphy)",
+  "date": "2007-09-01",
+  "serie": "tk",
+  "officiel": 12,
+  "total": 12
+ },
+ "tk-dp-l": {
+  "nom": "DP Kit dresseur (Lucario)",
+  "date": "2007-09-01",
+  "serie": "tk",
+  "officiel": 11,
+  "total": 11
+ },
+ "dp3": {
+  "nom": "Merveilles Secrètes",
+  "date": "2007-11-01",
+  "serie": "dp",
+  "officiel": 132,
+  "total": 132
+ },
+ "dp4": {
+  "nom": "Duels au Sommets",
+  "date": "2008-02-01",
+  "serie": "dp",
+  "officiel": 106,
+  "total": 106
+ },
+ "pop7": {
+  "nom": "POP Série 7",
+  "date": "2008-03-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "dp5": {
+  "nom": "Aube Majestueuse",
+  "date": "2008-05-01",
+  "serie": "dp",
+  "officiel": 100,
+  "total": 100
+ },
+ "dp6": {
+  "nom": "Éveil des Légendes",
+  "date": "2008-08-01",
+  "serie": "dp",
+  "officiel": 146,
+  "total": 146
+ },
+ "dp7": {
+  "nom": "Tempête",
+  "date": "2008-11-01",
+  "serie": "dp",
+  "officiel": 100,
+  "total": 106
+ },
+ "pl1": {
+  "nom": "Platine",
+  "date": "2009-02-11",
+  "serie": "pl",
+  "officiel": 127,
+  "total": 133
+ },
+ "pop9": {
+  "nom": "POP Série 9",
+  "date": "2009-03-01",
+  "serie": "pop",
+  "officiel": 17,
+  "total": 17
+ },
+ "pl2": {
+  "nom": "Rivaux Émergeants",
+  "date": "2009-05-16",
+  "serie": "pl",
+  "officiel": 111,
+  "total": 120
+ },
+ "pl3": {
+  "nom": "Vainqueurs Suprêmes",
+  "date": "2009-08-19",
+  "serie": "pl",
+  "officiel": 147,
+  "total": 162
+ },
+ "hgss1": {
+  "nom": "HeartGold SoulSilver",
+  "date": "2010-02-10",
+  "serie": "hgss",
+  "officiel": 123,
+  "total": 124
+ },
+ "hgssp": {
+  "nom": "Promo HGSS",
+  "date": "2010-02-11",
+  "serie": "hgss",
+  "officiel": 25,
+  "total": 25
+ },
+ "tk-hs-r": {
+  "nom": "HS Kit du dresseur (Raichu)",
+  "date": "2010-05-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-hs-g": {
+  "nom": "HS Kit du dresseur (Léviator)",
+  "date": "2010-05-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "hgss2": {
+  "nom": "Déchaînement",
+  "date": "2010-05-12",
+  "serie": "hgss",
+  "officiel": 95,
+  "total": 96
+ },
+ "hgss3": {
+  "nom": "Indomptable",
+  "date": "2010-08-18",
+  "serie": "hgss",
+  "officiel": 90,
+  "total": 91
+ },
+ "hgss4": {
+  "nom": "Triomphant",
+  "date": "2010-11-03",
+  "serie": "hgss",
+  "officiel": 102,
+  "total": 103
+ },
+ "col1": {
+  "nom": "L'appel des Légendes",
+  "date": "2011-02-09",
+  "serie": "col",
+  "officiel": 95,
+  "total": 106
+ },
+ "bw1": {
+  "nom": "Noir & Blanc",
+  "date": "2011-04-25",
+  "serie": "bw",
+  "officiel": 114,
+  "total": 115
+ },
+ "bwp": {
+  "nom": "Promo BW",
+  "date": "2011-04-26",
+  "serie": "bw",
+  "officiel": 101,
+  "total": 101
+ },
+ "2011bw": {
+  "nom": "Collection McDonald's 2011",
+  "date": "2011-06-17",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "bw2": {
+  "nom": "Pouvoirs Émergents",
+  "date": "2011-08-31",
+  "serie": "bw",
+  "officiel": 98,
+  "total": 98
+ },
+ "tk-bw-e": {
+  "nom": "BW Kit du dresseur (Minitaupe)",
+  "date": "2011-09-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-bw-z": {
+  "nom": "BW Kit du dresseur (Zoroark)",
+  "date": "2011-09-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "bw3": {
+  "nom": "Nobles Victoires",
+  "date": "2011-11-16",
+  "serie": "bw",
+  "officiel": 101,
+  "total": 102
+ },
+ "bw4": {
+  "nom": "Destinées Futures",
+  "date": "2012-02-08",
+  "serie": "bw",
+  "officiel": 99,
+  "total": 103
+ },
+ "bw5": {
+  "nom": "Explorateurs Obscurs",
+  "date": "2012-05-09",
+  "serie": "bw",
+  "officiel": 108,
+  "total": 111
+ },
+ "2012bw": {
+  "nom": "Collection McDonald's 2012",
+  "date": "2012-06-15",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "bw6": {
+  "nom": "Dragons Éxaltés",
+  "date": "2012-08-15",
+  "serie": "bw",
+  "officiel": 124,
+  "total": 128
+ },
+ "dv1": {
+  "nom": "Coffre des Dragons",
+  "date": "2012-10-05",
+  "serie": "bw",
+  "officiel": 20,
+  "total": 21
+ },
+ "bw7": {
+  "nom": "Frontières Franchies",
+  "date": "2012-11-07",
+  "serie": "bw",
+  "officiel": 149,
+  "total": 153
+ },
+ "bw8": {
+  "nom": "Tempète Plasma",
+  "date": "2013-02-06",
+  "serie": "bw",
+  "officiel": 135,
+  "total": 138
+ },
+ "bw9": {
+  "nom": "Glaciation Plasma",
+  "date": "2013-05-08",
+  "serie": "bw",
+  "officiel": 116,
+  "total": 122
+ },
+ "bw10": {
+  "nom": "Explosion Plasma",
+  "date": "2013-08-14",
+  "serie": "bw",
+  "officiel": 101,
+  "total": 105
+ },
+ "xyp": {
+  "nom": "Promo XY",
+  "date": "2013-10-12",
+  "serie": "xy",
+  "officiel": 211,
+  "total": 216
+ },
+ "2013bw": {
+  "nom": "Collection McDonald's 2013",
+  "date": "2013-11-01",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "rc": {
+  "nom": "Radiant Collection",
+  "date": "2013-11-06",
+  "serie": "bw",
+  "officiel": 25,
+  "total": 25
+ },
+ "xy0": {
+  "nom": "Bienvenue à Kalos",
+  "date": "2013-11-08",
+  "serie": "xy",
+  "officiel": 39,
+  "total": 39
+ },
+ "xya": {
+  "nom": "carte alternative A Jaune",
+  "date": "2014-02-05",
+  "serie": "xy",
+  "officiel": 6,
+  "total": 6
+ },
+ "xy1": {
+  "nom": "XY",
+  "date": "2014-02-05",
+  "serie": "xy",
+  "officiel": 146,
+  "total": 146
+ },
+ "tk-xy-sy": {
+  "nom": "XY Kit du dresseur (Nymphali)",
+  "date": "2014-03-12",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-xy-n": {
+  "nom": "XY Kit du dresseur (Bruyverne)",
+  "date": "2014-03-12",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "xy2": {
+  "nom": "Étincelles",
+  "date": "2014-05-07",
+  "serie": "xy",
+  "officiel": 106,
+  "total": 110
+ },
+ "2014xy": {
+  "nom": "Collection McDonald's 2014",
+  "date": "2014-05-23",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "xy3": {
+  "nom": "Poings Furieux",
+  "date": "2014-08-13",
+  "serie": "xy",
+  "officiel": 111,
+  "total": 114
+ },
+ "tk-xy-w": {
+  "nom": "XY Kit du dresseur (Grodoudou)",
+  "date": "2014-11-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-xy-b": {
+  "nom": "XY Kit du dresseur (Scalproie)",
+  "date": "2014-11-01",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "xy4": {
+  "nom": "Vigueur Spectrale",
+  "date": "2014-11-05",
+  "serie": "xy",
+  "officiel": 119,
+  "total": 124
+ },
+ "xy5": {
+  "nom": "Primo-Choc",
+  "date": "2015-02-04",
+  "serie": "xy",
+  "officiel": 160,
+  "total": 164
+ },
+ "dc1": {
+  "nom": "Double Danger",
+  "date": "2015-03-25",
+  "serie": "xy",
+  "officiel": 34,
+  "total": 34
+ },
+ "tk-xy-latia": {
+  "nom": "XY Kit du dresseur (Latias)",
+  "date": "2015-04-29",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-xy-latio": {
+  "nom": "XY Kit du dresseur (Latios)",
+  "date": "2015-04-29",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "xy6": {
+  "nom": "Ciel Rugissant",
+  "date": "2015-05-06",
+  "serie": "xy",
+  "officiel": 108,
+  "total": 112
+ },
+ "xy7": {
+  "nom": "Origines Antiques",
+  "date": "2015-08-12",
+  "serie": "xy",
+  "officiel": 98,
+  "total": 101
+ },
+ "xy8": {
+  "nom": "Impulsion Turbo",
+  "date": "2015-11-04",
+  "serie": "xy",
+  "officiel": 162,
+  "total": 165
+ },
+ "2015xy": {
+  "nom": "Collection McDonald's 2015",
+  "date": "2015-11-27",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "xy9": {
+  "nom": "Rupture Turbo",
+  "date": "2016-02-03",
+  "serie": "xy",
+  "officiel": 122,
+  "total": 126
+ },
+ "g1": {
+  "nom": "Générations",
+  "date": "2016-02-22",
+  "serie": "xy",
+  "officiel": 83,
+  "total": 117
+ },
+ "tk-xy-p": {
+  "nom": "XY Kit du dresseur (Pikachu Libre)",
+  "date": "2016-04-27",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-xy-su": {
+  "nom": "XY Kit du dresseur (Suicune)",
+  "date": "2016-04-27",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "xy10": {
+  "nom": "Impact des Destins",
+  "date": "2016-05-02",
+  "serie": "xy",
+  "officiel": 124,
+  "total": 129
+ },
+ "xy11": {
+  "nom": "Offensive Vapeur",
+  "date": "2016-08-03",
+  "serie": "xy",
+  "officiel": 114,
+  "total": 116
+ },
+ "2016xy": {
+  "nom": "Collection McDonald's 2016",
+  "date": "2016-08-20",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "xy12": {
+  "nom": "Évolutions",
+  "date": "2016-11-02",
+  "serie": "xy",
+  "officiel": 108,
+  "total": 113
+ },
+ "sm1": {
+  "nom": "Soleil et Lune",
+  "date": "2017-02-03",
+  "serie": "sm",
+  "officiel": 149,
+  "total": 163
+ },
+ "smp": {
+  "nom": "Promo SM",
+  "date": "2017-02-03",
+  "serie": "sm",
+  "officiel": 248,
+  "total": 248
+ },
+ "tk-sm-l": {
+  "nom": "SM Kit du dresseur (Lougarox)",
+  "date": "2017-04-21",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "tk-sm-r": {
+  "nom": "SM Kit du dresseur (Raichu d'Alola)",
+  "date": "2017-04-21",
+  "serie": "tk",
+  "officiel": 30,
+  "total": 30
+ },
+ "sm2": {
+  "nom": "Gardiens Ascendants",
+  "date": "2017-05-05",
+  "serie": "sm",
+  "officiel": 145,
+  "total": 169
+ },
+ "2017sm": {
+  "nom": "Collection McDonald's 2017",
+  "date": "2017-08-03",
+  "serie": "mc",
+  "officiel": 12,
+  "total": 12
+ },
+ "sm3": {
+  "nom": "Ombres Ardentes",
+  "date": "2017-08-04",
+  "serie": "sm",
+  "officiel": 147,
+  "total": 169
+ },
+ "sm3.5": {
+  "nom": "Légendes Brillantes",
+  "date": "2017-10-06",
+  "serie": "sm",
+  "officiel": 73,
+  "total": 78
+ },
+ "sm4": {
+  "nom": "Invasion Carmin",
+  "date": "2017-11-03",
+  "serie": "sm",
+  "officiel": 111,
+  "total": 125
+ },
+ "sm5": {
+  "nom": "Ultra-Prisme",
+  "date": "2018-02-02",
+  "serie": "sm",
+  "officiel": 156,
+  "total": 173
+ },
+ "sm6": {
+  "nom": "Lumière Interdite",
+  "date": "2018-05-04",
+  "serie": "sm",
+  "officiel": 131,
+  "total": 146
+ },
+ "2018sm-fr": {
+  "nom": "Collection McDonald's 2018",
+  "date": "2018-06-13",
+  "serie": "mc",
+  "officiel": 40,
+  "total": 40
+ },
+ "sm7": {
+  "nom": "Tempête Céleste",
+  "date": "2018-08-03",
+  "serie": "sm",
+  "officiel": 168,
+  "total": 183
+ },
+ "sm7.5": {
+  "nom": "Majesté Des Dragons",
+  "date": "2018-09-07",
+  "serie": "sm",
+  "officiel": 70,
+  "total": 78
+ },
+ "sm8": {
+  "nom": "Tonnerre Perdu",
+  "date": "2018-11-02",
+  "serie": "sm",
+  "officiel": 214,
+  "total": 236
+ },
+ "sm9": {
+  "nom": "Duo de Choc",
+  "date": "2019-01-31",
+  "serie": "sm",
+  "officiel": 181,
+  "total": 196
+ },
+ "det1": {
+  "nom": "Détective Pikachu",
+  "date": "2019-03-29",
+  "serie": "sm",
+  "officiel": 18,
+  "total": 18
+ },
+ "sm10": {
+  "nom": "Alliance Infaillible",
+  "date": "2019-05-03",
+  "serie": "sm",
+  "officiel": 214,
+  "total": 234
+ },
+ "sm11": {
+  "nom": "Harmonie des Esprits",
+  "date": "2019-08-02",
+  "serie": "sm",
+  "officiel": 236,
+  "total": 258
+ },
+ "sm115": {
+  "nom": "Destinées Occultes",
+  "date": "2019-08-23",
+  "serie": "sm",
+  "officiel": 68,
+  "total": 69
+ },
+ "sma": {
+  "nom": "Destinées Occultes Coffre Étincelant",
+  "date": "2019-08-23",
+  "serie": "sm",
+  "officiel": 94,
+  "total": 94
+ },
+ "2019sm-fr": {
+  "nom": "Collection McDonald's 2019",
+  "date": "2019-10-30",
+  "serie": "mc",
+  "officiel": 40,
+  "total": 41
+ },
+ "sm12": {
+  "nom": "Éclipse Cosmique",
+  "date": "2019-11-01",
+  "serie": "sm",
+  "officiel": 236,
+  "total": 271
+ },
+ "swshp": {
+  "nom": "Promo SWSH",
+  "date": "2019-11-15",
+  "serie": "swsh",
+  "officiel": 307,
+  "total": 307
+ },
+ "swsh1": {
+  "nom": "Épée et Bouclier",
+  "date": "2020-02-07",
+  "serie": "swsh",
+  "officiel": 202,
+  "total": 216
+ },
+ "swsh2": {
+  "nom": "Clash des Rebelles",
+  "date": "2020-05-01",
+  "serie": "swsh",
+  "officiel": 192,
+  "total": 209
+ },
+ "swsh3": {
+  "nom": "Ténèbres Embrasées",
+  "date": "2020-08-14",
+  "serie": "swsh",
+  "officiel": 189,
+  "total": 201
+ },
+ "swsh3.5": {
+  "nom": "La Voie du Maître",
+  "date": "2020-09-25",
+  "serie": "swsh",
+  "officiel": 73,
+  "total": 80
+ },
+ "swsh4": {
+  "nom": "Voltage Éclatant",
+  "date": "2020-11-13",
+  "serie": "swsh",
+  "officiel": 185,
+  "total": 203
+ },
+ "2021swsh": {
+  "nom": "Collection McDonald's 2021",
+  "date": "2021-02-09",
+  "serie": "mc",
+  "officiel": 25,
+  "total": 25
+ },
+ "swsh4.5sv": {
+  "nom": "Destinées Radieuses Coffre Étincelant",
+  "date": "2021-02-19",
+  "serie": "swsh",
+  "officiel": 122,
+  "total": 122
+ },
+ "swsh4.5": {
+  "nom": "Destinées Radieuses",
+  "date": "2021-02-19",
+  "serie": "swsh",
+  "officiel": 72,
+  "total": 73
+ },
+ "swsh5": {
+  "nom": "Styles de combat",
+  "date": "2021-03-19",
+  "serie": "swsh",
+  "officiel": 163,
+  "total": 183
+ },
+ "swsh6": {
+  "nom": "Règne de Glace",
+  "date": "2021-06-18",
+  "serie": "swsh",
+  "officiel": 198,
+  "total": 233
+ },
+ "swsh7": {
+  "nom": "Évolution Céleste",
+  "date": "2021-08-27",
+  "serie": "swsh",
+  "officiel": 203,
+  "total": 237
+ },
+ "cel25": {
+  "nom": "Célébrations",
+  "date": "2021-10-08",
+  "serie": "swsh",
+  "officiel": 25,
+  "total": 25
+ },
+ "cel25cc": {
+  "nom": "Célébrations Collection Classique",
+  "date": "2021-10-08",
+  "serie": "swsh",
+  "officiel": 25,
+  "total": 25
+ },
+ "swsh8": {
+  "nom": "Poing de Fusion",
+  "date": "2021-11-12",
+  "serie": "swsh",
+  "officiel": 264,
+  "total": 284
+ },
+ "swsh9": {
+  "nom": "Stars Étincelantes",
+  "date": "2022-02-25",
+  "serie": "swsh",
+  "officiel": 172,
+  "total": 186
+ },
+ "swsh9tg": {
+  "nom": "Stars Étincelantes Galerie de Dresseurs",
+  "date": "2022-02-25",
+  "serie": "swsh",
+  "officiel": 30,
+  "total": 30
+ },
+ "swsh10": {
+  "nom": "Astres Radieux",
+  "date": "2022-05-27",
+  "serie": "swsh",
+  "officiel": 189,
+  "total": 216
+ },
+ "swsh10tg": {
+  "nom": "Astres Radieux Galerie de Dresseurs",
+  "date": "2022-05-27",
+  "serie": "swsh",
+  "officiel": 30,
+  "total": 30
+ },
+ "swsh10.5": {
+  "nom": "Pokémon GO",
+  "date": "2022-07-01",
+  "serie": "swsh",
+  "officiel": 78,
+  "total": 88
+ },
+ "2022swsh": {
+  "nom": "Collection McDonald's 2022",
+  "date": "2022-08-03",
+  "serie": "mc",
+  "officiel": 15,
+  "total": 15
+ },
+ "swsh11": {
+  "nom": "Origine Perdue",
+  "date": "2022-09-09",
+  "serie": "swsh",
+  "officiel": 196,
+  "total": 217
+ },
+ "swsh11tg": {
+  "nom": "Origine Perdue Galerie de Dresseurs",
+  "date": "2022-09-09",
+  "serie": "swsh",
+  "officiel": 30,
+  "total": 30
+ },
+ "swsh12tg": {
+  "nom": "Tempête Argentée Galerie de Dresseurs",
+  "date": "2022-11-11",
+  "serie": "swsh",
+  "officiel": 30,
+  "total": 30
+ },
+ "swsh12": {
+  "nom": "Tempête Argentée",
+  "date": "2022-11-11",
+  "serie": "swsh",
+  "officiel": 195,
+  "total": 215
+ },
+ "swsh12.5gg": {
+  "nom": "Zénith Suprême Galerie Galaroise",
+  "date": "2023-01-20",
+  "serie": "swsh",
+  "officiel": 70,
+  "total": 70
+ },
+ "swsh12.5": {
+  "nom": "Zénith Suprême",
+  "date": "2023-01-20",
+  "serie": "swsh",
+  "officiel": 159,
+  "total": 160
+ },
+ "svp": {
+  "nom": "SVP Black Star Promos",
+  "date": "2023-03-31",
+  "serie": "sv",
+  "officiel": 225,
+  "total": 225
+ },
+ "sve": {
+  "nom": "Écarlate et Violet Énergie",
+  "date": "2023-03-31",
+  "serie": "sv",
+  "officiel": 24,
+  "total": 24
+ },
+ "sv01": {
+  "nom": "Écarlate et Violet",
+  "date": "2023-03-31",
+  "serie": "sv",
+  "officiel": 198,
+  "total": 258
+ },
+ "sv02": {
+  "nom": "Évolutions à Paldea",
+  "date": "2023-06-09",
+  "serie": "sv",
+  "officiel": 193,
+  "total": 279
+ },
+ "2023sv": {
+  "nom": "Collection McDonald's 2023",
+  "date": "2023-08-01",
+  "serie": "mc",
+  "officiel": 15,
+  "total": 15
+ },
+ "sv03": {
+  "nom": "Flammes Obsidiennes",
+  "date": "2023-08-11",
+  "serie": "sv",
+  "officiel": 197,
+  "total": 230
+ },
+ "sv03.5": {
+  "nom": "151",
+  "date": "2023-09-22",
+  "serie": "sv",
+  "officiel": 165,
+  "total": 207
+ },
+ "sv04": {
+  "nom": "Faille Paradoxe",
+  "date": "2023-11-03",
+  "serie": "sv",
+  "officiel": 182,
+  "total": 266
+ },
+ "sv04.5": {
+  "nom": "Destinées de Paldea",
+  "date": "2024-01-26",
+  "serie": "sv",
+  "officiel": 91,
+  "total": 245
+ },
+ "sv05": {
+  "nom": "Forces Temporelles",
+  "date": "2024-03-22",
+  "serie": "sv",
+  "officiel": 162,
+  "total": 218
+ },
+ "sv06": {
+  "nom": "Mascarade Crépusculaire",
+  "date": "2024-05-24",
+  "serie": "sv",
+  "officiel": 167,
+  "total": 226
+ },
+ "sv06.5": {
+  "nom": "Fable Nébuleuse",
+  "date": "2024-08-02",
+  "serie": "sv",
+  "officiel": 64,
+  "total": 99
+ },
+ "sv07": {
+  "nom": "Couronne Stellaire",
+  "date": "2024-09-13",
+  "serie": "sv",
+  "officiel": 142,
+  "total": 175
+ },
+ "P-A": {
+  "nom": "Promo-A",
+  "date": "2024-10-30",
+  "serie": "tcgp",
+  "officiel": 0,
+  "total": 73
+ },
+ "A1": {
+  "nom": "Puissance Génétique",
+  "date": "2024-10-30",
+  "serie": "tcgp",
+  "officiel": 226,
+  "total": 286
+ },
+ "sv08": {
+  "nom": "Étincelles Déferlantes",
+  "date": "2024-11-08",
+  "serie": "sv",
+  "officiel": 191,
+  "total": 252
+ },
+ "2024sv": {
+  "nom": "Collection McDonald's 2024",
+  "date": "2024-12-04",
+  "serie": "mc",
+  "officiel": 15,
+  "total": 15
+ },
+ "A1a": {
+  "nom": "L’Île Fabuleuse",
+  "date": "2024-12-17",
+  "serie": "tcgp",
+  "officiel": 68,
+  "total": 86
+ },
+ "sv08.5": {
+  "nom": "Évolutions Prismatiques",
+  "date": "2025-01-17",
+  "serie": "sv",
+  "officiel": 131,
+  "total": 180
+ },
+ "A2": {
+  "nom": "Choc Spatio-Temporel",
+  "date": "2025-01-30",
+  "serie": "tcgp",
+  "officiel": 140,
+  "total": 207
+ },
+ "A2a": {
+  "nom": "Lumière Triomphale",
+  "date": "2025-02-28",
+  "serie": "tcgp",
+  "officiel": 75,
+  "total": 96
+ },
+ "A2b": {
+  "nom": "Réjouissances Rayonnantes",
+  "date": "2025-03-27",
+  "serie": "tcgp",
+  "officiel": 72,
+  "total": 111
+ },
+ "sv09": {
+  "nom": "Aventures Ensemble",
+  "date": "2025-03-28",
+  "serie": "sv",
+  "officiel": 159,
+  "total": 190
+ },
+ "A3": {
+  "nom": "Gardiens Astraux",
+  "date": "2025-04-30",
+  "serie": "tcgp",
+  "officiel": 155,
+  "total": 239
+ },
+ "A3a": {
+  "nom": "Crise Interdimensionnelle",
+  "date": "2025-05-29",
+  "serie": "tcgp",
+  "officiel": 69,
+  "total": 103
+ },
+ "sv10": {
+  "nom": "Rivalités Destinées",
+  "date": "2025-05-30",
+  "serie": "sv",
+  "officiel": 182,
+  "total": 244
+ },
+ "A3b": {
+  "nom": "La Clairière d'Évoli",
+  "date": "2025-06-26",
+  "serie": "tcgp",
+  "officiel": 69,
+  "total": 107
+ },
+ "sv10.5b": {
+  "nom": "Foudre Noire",
+  "date": "2025-07-17",
+  "serie": "sv",
+  "officiel": 86,
+  "total": 172
+ },
+ "sv10.5w": {
+  "nom": "Flamme Blanche",
+  "date": "2025-07-17",
+  "serie": "sv",
+  "officiel": 86,
+  "total": 173
+ },
+ "A4": {
+  "nom": "Sagesse Entre Ciel et Mer",
+  "date": "2025-07-30",
+  "serie": "tcgp",
+  "officiel": 161,
+  "total": 241
+ },
+ "A4a": {
+  "nom": "Source Secrète",
+  "date": "2025-08-28",
+  "serie": "tcgp",
+  "officiel": 71,
+  "total": 105
+ },
+ "mee": {
+  "nom": "Méga-Évolution Énergie",
+  "date": "2025-09-25",
+  "serie": "me",
+  "officiel": 16,
+  "total": 16
+ },
+ "mep": {
+  "nom": "MEP Black Star Promos",
+  "date": "2025-09-26",
+  "serie": "me",
+  "officiel": 0,
+  "total": 115
+ },
+ "me01": {
+  "nom": "Méga-Évolution",
+  "date": "2025-09-26",
+  "serie": "me",
+  "officiel": 132,
+  "total": 188
+ },
+ "B1": {
+  "nom": "Méga-Ascension",
+  "date": "2025-10-30",
+  "serie": "tcgp",
+  "officiel": 226,
+  "total": 331
+ },
+ "me02": {
+  "nom": "Flammes Fantasmagoriques",
+  "date": "2025-11-14",
+  "serie": "me",
+  "officiel": 94,
+  "total": 130
+ },
+ "B1a": {
+  "nom": "Embrasement Écarlate",
+  "date": "2025-12-17",
+  "serie": "tcgp",
+  "officiel": 69,
+  "total": 69
+ },
+ "B2": {
+  "nom": "Parade Onirique",
+  "date": "2026-01-29",
+  "serie": "tcgp",
+  "officiel": 155,
+  "total": 155
+ },
+ "me02.5": {
+  "nom": "Héros Transcendants",
+  "date": "2026-01-30",
+  "serie": "me",
+  "officiel": 217,
+  "total": 295
+ },
+ "B2a": {
+  "nom": "Merveilles de Paldea",
+  "date": "2026-02-26",
+  "serie": "tcgp",
+  "officiel": 93,
+  "total": 131
+ },
+ "me03": {
+  "nom": "Équilibre Parfait",
+  "date": "2026-03-27",
+  "serie": "me",
+  "officiel": 88,
+  "total": 124
+ },
+ "me04": {
+  "nom": "Chaos Ascendant",
+  "date": "2026-05-22",
+  "serie": "me",
+  "officiel": 86,
+  "total": 122
+ },
+ "me05": {
+  "nom": "Nuit Noire",
+  "date": "2026-07-17",
+  "serie": "me",
+  "officiel": 84,
+  "total": 120
+ },
+ "30th": {
+  "nom": "30ᵉ Anniversaire",
+  "date": "2026-09-16",
+  "serie": "me",
+  "officiel": 128,
+  "total": 161
+ },
+ "30th-c": {
+  "nom": "Collection Classique 30ᵉ Anniversaire",
+  "date": "2026-09-16",
+  "serie": "me",
+  "officiel": 30,
+  "total": 30
+ },
+ "me06": {
+  "nom": "Règne Delta",
+  "date": "2026-11-06",
+  "serie": "me",
+  "officiel": 103,
+  "total": 141
+ }
+}
