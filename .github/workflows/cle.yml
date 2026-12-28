@@ -1,0 +1,23 @@
+name: Renouveler la clé Instagram
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cle:
+    runs-on: ubuntu-latest
+    env:
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      GH_TOKEN: ${{ secrets.CLE_GITHUB }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: |
+          if [ -z "$INSTAGRAM_TOKEN" ]; then echo "Pas encore de clé Instagram."; exit 0; fi
+          NOUVELLE=$(python robot/lancer.py renouveler)
+          echo "::add-mask::$NOUVELLE"
+          printf '%s' "$NOUVELLE" | gh secret set INSTAGRAM_TOKEN --repo "$GITHUB_REPOSITORY"

@@ -1,0 +1,51 @@
+name: Publier le post du jour
+on:
+  schedule:
+    # 18 h à Paris, été comme hiver, avec une tentative de secours. Le robot ne poste qu'une fois par jour.
+    - cron: "7 16,17,18,19 * * *"
+  workflow_dispatch:
+    inputs:
+      format:
+        description: Format voulu
+        type: choice
+        options: [planning, apercu, hausses, baisses, devine, duel, extension, budget]
+permissions:
+  contents: write
+concurrency: robot
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+      PUBLIER: ${{ vars.PUBLIER }}
+      FORCER: ${{ github.event_name == 'workflow_dispatch' && 'oui' || 'non' }}
+      FORMAT: ${{ inputs.format }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - name: Relever les prix et dessiner les slides
+        run: |
+          if [ "$FORMAT" = "apercu" ]; then python robot/lancer.py apercu; else python robot/lancer.py preparer "$FORMAT"; fi
+      - name: Mettre les images en ligne
+        if: ${{ hashFiles('posts/**/*.jpg') != '' }}
+        run: |
+          git config user.name "robot" && git config user.email "robot@users.noreply.github.com"
+          rm -rf /tmp/images && mkdir /tmp/images && cp -r posts /tmp/images/
+          cd /tmp/images && git init -q -b images && git add . 
+          git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -qm "Post du jour"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" images
+          echo "ADRESSE_IMAGES=https://raw.githubusercontent.com/${{ github.repository }}/$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          sleep 10
+      - name: Publier sur Instagram
+        if: ${{ inputs.format != 'apercu' }}
+        run: python robot/lancer.py publier
+      - name: Garder la mémoire du robot
+        if: always()
+        run: |
+          git config user.name "robot" && git config user.email "robot@users.noreply.github.com"
+          rm -f data/cartes.json; mkdir -p data
+          git add -A data; [ -f index.html ] && git add index.html
+          git diff --cached --quiet || (git commit -qm "Post du jour" && git pull -q --rebase && git push -q)
