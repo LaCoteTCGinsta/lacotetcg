@@ -13,17 +13,18 @@ def extensions_recentes(nombre):
     """Les dernières extensions sorties, sans celles du jeu mobile Pocket."""
     connues = lire(DATA / "extensions.json", {})
     liste = telecharger_json(f"{API}/sets") or []
-    for extension in liste:
-        if extension["id"] not in connues:
-            detail = telecharger_json(f"{API}/sets/{extension['id']}")
-            if detail:
-                connues[extension["id"]] = {
-                    "nom": detail["name"],
-                    "date": detail.get("releaseDate") or "",
-                    "serie": (detail.get("serie") or {}).get("id", ""),
-                    "officiel": (detail.get("cardCount") or {}).get("official", 0),
-                    "total": (detail.get("cardCount") or {}).get("total", 0),
-                }
+    nouvelles = [e["id"] for e in liste if e["id"] not in connues]
+    with ThreadPoolExecutor(5) as groupe:
+        details = list(groupe.map(lambda cle: telecharger_json(f"{API}/sets/{cle}"), nouvelles))
+    for cle, detail in zip(nouvelles, details):
+        if detail:
+            connues[cle] = {
+                "nom": detail["name"],
+                "date": detail.get("releaseDate") or "",
+                "serie": (detail.get("serie") or {}).get("id", ""),
+                "officiel": (detail.get("cardCount") or {}).get("official", 0),
+                "total": (detail.get("cardCount") or {}).get("total", 0),
+            }
     ecrire(DATA / "extensions.json", connues)
     jour = maintenant().date().isoformat()
     retenues = [

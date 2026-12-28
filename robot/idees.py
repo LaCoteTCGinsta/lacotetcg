@@ -44,7 +44,8 @@ def choisir(cartes, format_voulu=None):
     r = config()["cartes"]
     hasard = random.Random(maintenant().date().isoformat())
     vues = deja_vues(r["jours_sans_repeter_une_carte"])
-    libres = [c for c in cartes if c["id"] not in vues]
+    # Moyenne 7 jours et tendance Cardmarket doivent se rejoindre : un gros écart, c'est une ou deux ventes bizarres.
+    libres = [c for c in cartes if c["id"] not in vues and abs(c["p7"] / c["tendance"] - 1) * 100 <= r["ecart_maxi_avec_la_tendance"]]
     solides = [
         c for c in libres
         if c["p30"] >= r["prix_mini"] and r["variation_mini"] <= abs(variation(c)) <= r["variation_maxi"]
@@ -97,7 +98,7 @@ def devine(libres, solides, hasard, r):
 
 def duel(libres, solides, hasard, r):
     possibles = sorted((c for c in libres if c["p7"] >= 20), key=lambda c: c["p7"])
-    paires = [(a, b) for a, b in zip(possibles, possibles[3:]) if 1.12 <= b["p7"] / a["p7"] <= 1.8 and a["nom"] != b["nom"]]
+    paires = [(a, b) for a, b in zip(possibles, possibles[3:]) if 1.12 <= b["p7"] / a["p7"] <= 1.8 and a["nom"] != b["nom"] and b["tendance"] > a["tendance"]]
     if not paires:
         return None
     paire = list(hasard.choice(paires))

@@ -125,13 +125,13 @@ def composer(post, images):
     if f in ("hausses", "baisses"):
         monte = f == "hausses"
         astre = "" if monte else lune()
-        s.ajouter(s.carte(c[0], 490, 575, 430, flou=monte), s.titre([(pourcent(variation(c[0])), 290), ("CETTE SEMAINE" if monte else "ÇA PIQUE", 126)]),
+        s.ajouter(s.carte(c[0], 490, 575, 430, flou=monte), s.titre([(pourcent(variation(c[0])), 290), ("EN CE MOMENT" if monte else "ÇA PIQUE", 126)]),
                   s.boite("Tu l'as peut-être dans ton classeur." if monte else f"{html.escape(c[0]['nom'])} et 4 autres qui plongent.", 60, 730, 370, 54), derriere=astre)
         gros = lambda k: pourcent(variation(k))
         s.ajouter(s.rang(165, c[4], 5, gros(c[4]), evolution(c[4])), s.rang(670, c[3], 4, gros(c[3]), evolution(c[3]), True))
         s.ajouter(s.rang(165, c[2], 3, gros(c[2]), evolution(c[2])), s.rang(670, c[1], 2, gros(c[1]), evolution(c[1]), True), suite="Et le n°\u00a01\u00a0?")
         s.ajouter(s.carte(c[0], 555, 560, 400), s.titre([(c[0]["nom"].upper(), 180), (gros(c[0]), 215)]),
-                  s.boite(f"{html.escape(c[0]['extension'])}, {c[0]['numero']}/{c[0]['officiel']}", 60, 700, 420, 44), s.boite(evolution(c[0]), 60, 870, 455, 56), derriere=astre)
+                  s.boite(f"{html.escape(c[0]['extension'])}, {c[0]['numero']}/{c[0]['officiel']}", 60, 660, 420, 44), s.boite(evolution(c[0]), 60, 880, 455, 56), derriere=astre)
         s.fin([("T'EN AS UNE", 180), ("DANS TON", 140), ("CLASSEUR\u00a0?", 180)] if monte else [("TU GARDES", 190), ("OU TU", 140), ("LÂCHES\u00a0?", 190)], "Dis-moi laquelle en commentaire.", c[1])
     elif f == "extension":
         nom = c[0]["extension"].upper()
