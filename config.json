@@ -15,6 +15,7 @@
     "nombre_extensions": 14,
     "prix_mini": 8,
     "variation_mini": 5,
+    "ecart_maxi_avec_la_tendance": 15,
     "variation_maxi": 150,
     "prix_budget_mini": 2,
     "prix_budget_maxi": 10,
