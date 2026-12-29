@@ -1,0 +1,33 @@
+{
+ "cartes": [
+  {
+   "id": "me02.5-286",
+   "nom": "Zoroark-ex de N",
+   "numero": "286",
+   "extension": "Héros Transcendants",
+   "extension_id": "me02.5",
+   "officiel": 217,
+   "image": "https://assets.tcgdex.net/fr/me/me02.5/286/high.webp",
+   "p7": 117.3,
+   "p30": 109.73,
+   "tendance": 119.46,
+   "maj": "2026-12-29T14:33:53.417Z"
+  }
+ ],
+ "choix": [
+  115,
+  210,
+  360,
+  630
+ ],
+ "bonne": "A",
+ "legende": "Réponds AVANT de swiper. Pas de triche 👀\n\nA, B, C ou D ? Mets ta réponse en commentaire 👇\n\nLes cartes du jour sont en bio 🔗\n\nPrix : moyenne Cardmarket sur 7 jours, toutes langues. Pour info, pas un conseil d'achat.\n\n#pokemontcg #cartespokemon #collectionpokemon",
+ "format": "devine",
+ "jour": "2026-12-29",
+ "slides": [
+  "posts/2026-12-29/1.jpg",
+  "posts/2026-12-29/2.jpg",
+  "posts/2026-12-29/3.jpg",
+  "posts/2026-12-29/4.jpg"
+ ]
+}
