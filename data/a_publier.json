@@ -1,33 +1,79 @@
 {
  "cartes": [
   {
-   "id": "me02.5-286",
-   "nom": "Zoroark-ex de N",
-   "numero": "286",
+   "id": "me02-130",
+   "nom": "Méga-Dracaufeu X-ex",
+   "numero": "130",
+   "extension": "Flammes Fantasmagoriques",
+   "extension_id": "me02",
+   "officiel": 94,
+   "image": "https://assets.tcgdex.net/fr/me/me02/130/high.webp",
+   "p7": 211.77,
+   "p30": 406.51,
+   "tendance": 190.16,
+   "maj": "2026-12-30T12:12:37.553Z"
+  },
+  {
+   "id": "sv10.5b-155",
+   "nom": "Gueriaigle",
+   "numero": "155",
+   "extension": "Foudre Noire",
+   "extension_id": "sv10.5b",
+   "officiel": 86,
+   "image": "https://assets.tcgdex.net/fr/sv/sv10.5b/155/high.webp",
+   "p7": 8.26,
+   "p30": 12.26,
+   "tendance": 9.6,
+   "maj": "2026-12-30T12:12:37.546Z"
+  },
+  {
+   "id": "sv10.5b-096",
+   "nom": "Gaulet",
+   "numero": "096",
+   "extension": "Foudre Noire",
+   "extension_id": "sv10.5b",
+   "officiel": 86,
+   "image": "https://assets.tcgdex.net/fr/sv/sv10.5b/096/high.webp",
+   "p7": 28.5,
+   "p30": 39.8,
+   "tendance": 30.7,
+   "maj": "2026-12-30T12:12:37.566Z"
+  },
+  {
+   "id": "sv10.5b-150",
+   "nom": "Déflaisan",
+   "numero": "150",
+   "extension": "Foudre Noire",
+   "extension_id": "sv10.5b",
+   "officiel": 86,
+   "image": "https://assets.tcgdex.net/fr/sv/sv10.5b/150/high.webp",
+   "p7": 27.53,
+   "p30": 35.99,
+   "tendance": 29.86,
+   "maj": "2026-12-30T12:12:37.546Z"
+  },
+  {
+   "id": "me02.5-295",
+   "nom": "Méga-Dracolosse-ex",
+   "numero": "295",
    "extension": "Héros Transcendants",
    "extension_id": "me02.5",
    "officiel": 217,
-   "image": "https://assets.tcgdex.net/fr/me/me02.5/286/high.webp",
-   "p7": 117.3,
-   "p30": 109.73,
-   "tendance": 119.46,
-   "maj": "2026-12-29T14:33:53.417Z"
+   "image": "https://assets.tcgdex.net/fr/me/me02.5/295/high.webp",
+   "p7": 146.09,
+   "p30": 181.91,
+   "tendance": 170.4,
+   "maj": "2026-12-30T12:12:37.553Z"
   }
  ],
- "choix": [
-  115,
-  210,
-  360,
-  630
- ],
- "bonne": "A",
- "legende": "Réponds AVANT de swiper. Pas de triche 👀\n\nA, B, C ou D ? Mets ta réponse en commentaire 👇\n\nLes cartes du jour sont en bio 🔗\n\nPrix : moyenne Cardmarket sur 7 jours, toutes langues. Pour info, pas un conseil d'achat.\n\n#pokemontcg #cartespokemon #collectionpokemon",
- "format": "devine",
- "jour": "2026-12-29",
+ "legende": "5 cartes qui dégringolent, et Méga-Dracaufeu X-ex en tête 📉\n\nTu gardes ou tu lâches ? 👇\n\nLes cartes du jour sont en bio 🔗\n\nPrix : moyenne Cardmarket sur 7 jours, toutes langues. Pour info, pas un conseil d'achat.\n\n#pokemontcg #cartespokemon #collectionpokemon",
+ "format": "baisses",
+ "jour": "2026-12-30",
  "slides": [
-  "posts/2026-12-29/1.jpg",
-  "posts/2026-12-29/2.jpg",
-  "posts/2026-12-29/3.jpg",
-  "posts/2026-12-29/4.jpg"
+  "posts/2026-12-30/1.jpg",
+  "posts/2026-12-30/2.jpg",
+  "posts/2026-12-30/3.jpg",
+  "posts/2026-12-30/4.jpg",
+  "posts/2026-12-30/5.jpg"
  ]
 }
