@@ -1,38 +1,79 @@
 {
  "cartes": [
   {
-   "id": "sv10.5w-172",
-   "nom": "Victini",
-   "numero": "172",
-   "extension": "Flamme Blanche",
-   "extension_id": "sv10.5w",
-   "officiel": 86,
-   "image": "https://assets.tcgdex.net/fr/sv/sv10.5w/172/high.webp",
-   "p7": 491.14,
-   "p30": 445.58,
-   "tendance": 447.02,
-   "maj": "2026-12-31T12:12:59.170Z"
+   "id": "sv09-184",
+   "nom": "Mélofée-ex de Lilie",
+   "numero": "184",
+   "extension": "Aventures Ensemble",
+   "extension_id": "sv09",
+   "officiel": 159,
+   "image": "https://assets.tcgdex.net/fr/sv/sv09/184/high.webp",
+   "p7": 95.55,
+   "p30": 92.08,
+   "tendance": 92.62,
+   "maj": "2027-01-01T13:36:45.937Z"
   },
   {
-   "id": "sv10.5b-172",
-   "nom": "Zekrom-ex",
-   "numero": "172",
-   "extension": "Foudre Noire",
-   "extension_id": "sv10.5b",
-   "officiel": 86,
-   "image": "https://assets.tcgdex.net/fr/sv/sv10.5b/172/high.webp",
-   "p7": 385.95,
-   "p30": 431.01,
-   "tendance": 430.6,
-   "maj": "2026-12-31T12:12:59.174Z"
+   "id": "sv09-187",
+   "nom": "Drattak-ex",
+   "numero": "187",
+   "extension": "Aventures Ensemble",
+   "extension_id": "sv09",
+   "officiel": 159,
+   "image": "https://assets.tcgdex.net/fr/sv/sv09/187/high.webp",
+   "p7": 59.39,
+   "p30": 55.78,
+   "tendance": 62.1,
+   "maj": "2027-01-01T13:36:46.025Z"
+  },
+  {
+   "id": "sv09-185",
+   "nom": "Zoroark-ex de N",
+   "numero": "185",
+   "extension": "Aventures Ensemble",
+   "extension_id": "sv09",
+   "officiel": 159,
+   "image": "https://assets.tcgdex.net/fr/sv/sv09/185/high.webp",
+   "p7": 43.81,
+   "p30": 42.31,
+   "tendance": 40.71,
+   "maj": "2027-01-01T13:36:45.996Z"
+  },
+  {
+   "id": "sv09-183",
+   "nom": "Ampibidou-ex de Mashynn",
+   "numero": "183",
+   "extension": "Aventures Ensemble",
+   "extension_id": "sv09",
+   "officiel": 159,
+   "image": "https://assets.tcgdex.net/fr/sv/sv09/183/high.webp",
+   "p7": 28.81,
+   "p30": 28.63,
+   "tendance": 28.34,
+   "maj": "2027-01-01T12:12:59.771Z"
+  },
+  {
+   "id": "sv09-186",
+   "nom": "Zacian-ex de Nabil",
+   "numero": "186",
+   "extension": "Aventures Ensemble",
+   "extension_id": "sv09",
+   "officiel": 159,
+   "image": "https://assets.tcgdex.net/fr/sv/sv09/186/high.webp",
+   "p7": 28.02,
+   "p30": 29.07,
+   "tendance": 29.64,
+   "maj": "2027-01-01T12:12:59.771Z"
   }
  ],
- "legende": "Une seule des deux vaut plus cher. Tu mises sur laquelle ? ⚔️\n\nGauche ou droite ? Réponds avant de swiper 👇\n\nLes cartes du jour sont en bio 🔗\n\nPrix : moyenne Cardmarket sur 7 jours, toutes langues. Pour info, pas un conseil d'achat.\n\n#pokemontcg #cartespokemon #collectionpokemon",
- "format": "duel",
- "jour": "2026-12-31",
+ "legende": "T'as ouvert du Aventures Ensemble ? Vérifie que t'as pas raté ça 👀\n\nLaquelle tu veux tirer ? 👇\n\nPublicité : je tiens aussi la boutique SinyaTCG, cartes et displays scellés. Lien en bio 🔗\n\nPrix : moyenne Cardmarket sur 7 jours, toutes langues. Pour info, pas un conseil d'achat.\n\n#pokemontcg #cartespokemon #collectionpokemon",
+ "format": "extension",
+ "jour": "2027-01-01",
  "slides": [
-  "posts/2026-12-31/1.jpg",
-  "posts/2026-12-31/2.jpg",
-  "posts/2026-12-31/3.jpg"
+  "posts/2027-01-01/1.jpg",
+  "posts/2027-01-01/2.jpg",
+  "posts/2027-01-01/3.jpg",
+  "posts/2027-01-01/4.jpg",
+  "posts/2027-01-01/5.jpg"
  ]
 }
